@@ -1,0 +1,21 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+.splitpanes__splitter {
+    background: #2e2e2e !important;
+    padding: 6px !important;
+    border: none !important;
+}
+
+.splitpanes__splitter::after {
+    background: white !important;
+}
+
+.splitpanes__splitter::before {
+    background: white !important;
+}
+
+.splitpanes__splitter:hover {
+    background: #3e3e3e !important;
+}
