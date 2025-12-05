@@ -1,4 +1,4 @@
-# codilink-svelte5 
+# run-vanila-svelte5 
 ![](static/image.png)
 **Dependencias a instalar**
 
