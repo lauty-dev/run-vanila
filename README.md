@@ -1,4 +1,4 @@
-# run-vanila-svelte5 Elias ruiz 
+# run-vanila-svelte5  
 ![](static/image.png)
 **Dependencias a instalar**
 
